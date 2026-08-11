@@ -8,9 +8,14 @@ for Admin, Sales, Warehouse, and Accounts staff.
 
 | | |
 |---|---|
-| Frontend (Vercel) | `<filled in after deploy>` |
-| Backend API (Render) | `<filled in after deploy>` |
+| GitHub repo | https://github.com/Akhilesh-2007/mini-erp-crm-portal |
+| Frontend (Vercel) | https://frontend-six-liart-80.vercel.app |
+| Backend API (Render) | https://erp-crm-backend-kj4h.onrender.com (`/api` prefix for all endpoints, `/health` for a liveness check) |
 | Postgres | Render managed Postgres (free tier) |
+
+> **Free-tier note:** the backend spins down after ~15 min idle; the first
+> request after that can take 30–50s and occasionally returns a stray 404
+> while it wakes up — retry once. See Known Limitations.
 
 ## Test login credentials
 
